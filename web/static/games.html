@@ -8,7 +8,12 @@
         <div class="container mx-auto px-4 py-8 max-w-4xl">
             <!-- Search Card -->
             <div class="bg-white rounded-2xl shadow-lg p-6 mb-8">
-                <h1 class="text-2xl font-bold text-slate-800 mb-6">Suche nach Videospielen</h1>
+                <div class="flex items-center justify-between gap-4 mb-6">
+                    <h1 class="text-2xl font-bold text-slate-800">Suche nach Videospielen</h1>
+                    <a href="/" class="shrink-0 px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 border border-slate-200 rounded-xl transition-colors">
+                        ← Zurück
+                    </a>
+                </div>
                 
                 <form hx-post="/games-search/" hx-target="#display-games" hx-indicator="#spinner" class="space-y-4">
                     <!-- Search Input -->
